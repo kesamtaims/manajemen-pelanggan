@@ -10,7 +10,7 @@ Aplikasi web manajemen pelanggan, transaksi, dan produk berbasis PHP + MySQL.
 - Laporan bulanan
 - Dashboard dengan grafik omzet 7 hari terakhir
 
-## 📱 Update Terbaru — Mobile Responsive
+## 📱 Update Terbaru Mobile Responsive
 Versi terbaru (`manajemen_pelanggan_mobile`) menambahkan tampilan responsif penuh:
 - Sidebar berubah jadi menu hamburger di layar HP
 - Tabel otomatis berubah jadi tampilan kartu di mobile
